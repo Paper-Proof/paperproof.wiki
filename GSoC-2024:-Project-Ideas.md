@@ -13,7 +13,8 @@ When you look at our root folder, you will see `/lean`, `/extension` and `/app`.
 
 In `/lean` folder, we keep our Lean parser; in `/extension` folder, we keep code for our VSCode extension; and in `/app`, we keep our rendering engine written in React. In order to make Paperproof work with Coq, you would need to write Coq parser (note: take a look at [Traf](https://github.com/hide-kawabata/traf), you should be able to glean some inspiration from their implementation of Coq parser), and slightly adjust Coq's VSCode extension, like shown on the following image.  
 
-<img width="800" alt="image" src="https://github.com/Paper-Proof/paperproof/assets/7578559/e97b85c7-a5f1-4645-9c58-2c062a5b9d14">
+<img width="800" alt="image" src="https://github.com/Paper-Proof/paperproof/assets/7578559/0dd2ad75-44e0-40db-b09d-b1d85fcf4dd8">
+
 
 #### Expected Outcomes
 
