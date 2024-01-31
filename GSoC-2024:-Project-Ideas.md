@@ -71,21 +71,22 @@ TODO
 
 
 
-## Project 4: Integration of Paperproof with other text editors
+## Project 4: Integration of Paperproof with Neovim
 
 #### Description
 
-Lean 4 is also supported by Neovim ([link](https://github.com/Julian/lean.nvim)) & Emacs ([link](https://github.com/leanprover/lean4-mode)).
-To implement support for Paperproof in this editor, you would need to rewrite code in the `/extension` folder.
+Besides VSCode, Lean 4 is also supported by Neovim ([link](https://github.com/Julian/lean.nvim)), and Emacs ([link](https://github.com/leanprover/lean4-mode)) text editors.
+To implement support for Paperproof in a new text editor, you would need to rewrite code in the `/extension` folder.
+
+*Note: you can apply for both Neovim (Project 4) and Emacs (Project 5) integration projects at the same time. If you'd like to go this route, you can mention "Expected Size of Project" as Medium (175 hours) in your application.*
 
 #### Expected Outcomes
 
-TODO
+We expect 
 
 #### Skills Required
 
-- Lua (if you want to write a Paperproof extension for Neovim)
-- Lisp (if you want to write a Paperproof extension for Emacs)
+- Lua
 
 #### Mentors
 
@@ -93,7 +94,35 @@ TODO
 
 #### Expected Size of Project
 
-Medium (175 hours)
+Small (90 hours)
+
+#### Difficulty
+
+Easy
+
+
+
+## Project 5: Integration of Paperproof with Emacs
+
+#### Description
+
+Same as with Project 4.
+
+#### Expected Outcomes
+
+We expect 
+
+#### Skills Required
+
+- Lisp
+
+#### Mentors
+
+@lakesare, @antonkov
+
+#### Expected Size of Project
+
+Small (90 hours)
 
 #### Difficulty
 
