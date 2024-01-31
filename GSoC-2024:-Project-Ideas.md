@@ -67,26 +67,30 @@ Hard
 
 ## Project 3: Implement travel in-between theorems
 
-TODO
+#### Description
+
+Implement jumping between theorems like here
+https://youtu.be/DWuAGt2RDaM?si=z2xcU-I2tx8cc9V7&t=1335 
 
 
 
-## Project 4: Integration of Paperproof with Neovim
+## Project 4: Integration of Paperproof with Neovim and Emacs
 
 #### Description
 
-Besides VSCode, Lean 4 is also supported by Neovim ([link](https://github.com/Julian/lean.nvim)), and Emacs ([link](https://github.com/leanprover/lean4-mode)) text editors.
+Besides VSCode, Lean 4 is also supported by Neovim ([link](https://github.com/Julian/lean.nvim)), and Emacs ([link](https://github.com/leanprover/lean4-mode)) text editors.  
 To implement support for Paperproof in a new text editor, you would need to rewrite code in the `/extension` folder.
 
-*Note: you can apply for both Neovim (Project 4) and Emacs (Project 5) integration projects at the same time. If you'd like to go this route, you can mention "Expected Size of Project" as Medium (175 hours) in your application.*
+*Note: you can apply for both Neovim and Emacs integration projects at the same time, or you can only apply for one.*
 
 #### Expected Outcomes
 
-We expect 
+We expect fully working extensions.
 
 #### Skills Required
 
-- Lua
+- Lua (if you want to write the extension for Neovim)
+- Lisp (if you want to write the extension for Emacs)
 
 #### Mentors
 
@@ -94,36 +98,12 @@ We expect
 
 #### Expected Size of Project
 
-Small (90 hours)
+Only Neovim: Small (90 hours)
+Only Emacs: Small (90 hours)
+Both: Medium (175 hours)
 
 #### Difficulty
 
 Easy
 
 
-
-## Project 5: Integration of Paperproof with Emacs
-
-#### Description
-
-Same as with Project 4.
-
-#### Expected Outcomes
-
-We expect 
-
-#### Skills Required
-
-- Lisp
-
-#### Mentors
-
-@lakesare, @antonkov
-
-#### Expected Size of Project
-
-Small (90 hours)
-
-#### Difficulty
-
-Easy
