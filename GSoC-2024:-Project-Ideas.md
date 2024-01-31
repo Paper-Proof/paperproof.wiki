@@ -89,6 +89,7 @@ We expect fully working extensions.
 
 #### Skills Required
 
+- Language Server Protocol
 - Lua (if you want to write the extension for Neovim)
 - Lisp (if you want to write the extension for Emacs)
 
