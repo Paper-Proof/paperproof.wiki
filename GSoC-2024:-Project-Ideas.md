@@ -25,7 +25,7 @@ We also expect gifs and images showing Coq-Paperproof in action.
 #### Skills Required
 
 - Coq (required)
-- Javascript (desirable)
+- Javascript (nice to have)
 
 #### Mentors
 
@@ -49,7 +49,7 @@ We are also open to integrations with other proof assistants - feel free to sugg
 #### Skills Required
 
 - experience with a proof assistant of your choice (required)
-- Javascript (desirable)
+- Javascript (nice to have)
 
 #### Mentors
 
