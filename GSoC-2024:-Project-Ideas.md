@@ -48,7 +48,7 @@ We are also open to integrations with other proof assistants - feel free to sugg
 ### Details
 
 **Mentors**: Evgenia Karunus, Anton Kovsharov  
-**Size of project**: Large (350 hours)
+**Size of project**: Large (350 hours)  
 **Difficulty**: Hard
 
 
@@ -62,7 +62,7 @@ https://youtu.be/DWuAGt2RDaM?si=z2xcU-I2tx8cc9V7&t=1335
 ### Details
 
 **Mentors**: Evgenia Karunus, Anton Kovsharov  
-**Size of project**: Medium (175 hours)
+**Size of project**: Medium (175 hours)  
 **Difficulty**: Medium
 
 
