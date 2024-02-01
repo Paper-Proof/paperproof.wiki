@@ -72,9 +72,9 @@ Fully working Neovim-Paperproof extension, fully working Emacs-Paperproof extens
 
 **Mentors**: Evgenia Karunus, Anton Kovsharov  
 **Size of project**:  
-- Only Neovim: Small (90 hours)  
-- Only Emacs: Small (90 hours)  
-- Both: Medium (175 hours)  
+- Only Neovim - Small (90 hours)  
+- Only Emacs - Small (90 hours)  
+- Both - Medium (175 hours)  
 
 **Difficulty**: Easy
 
