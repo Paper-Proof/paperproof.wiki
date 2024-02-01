@@ -10,7 +10,7 @@ Like [mentioned](https://youtu.be/DWuAGt2RDaM?si=DzWxW9XVhmTtWB1v&t=533) in our 
 When you look at our root folder, you will see `/lean`, `/extension` and `/app` subfolders. In `/lean` folder, we keep our Lean parser; in `/extension` folder, we keep code for our VSCode extension; and in `/app`, we keep our rendering engine written in React. In order to make Paperproof work with Coq, you would need to write Coq parser (note: take a look at [Traf](https://github.com/hide-kawabata/traf), you should be able to glean some inspiration from their implementation of Coq parser), and slightly adjust Coq's VSCode extension, like shown on the following image.  
 
 <div align="center">
-  <img width="800" alt="image" src="https://github.com/Paper-Proof/paperproof/assets/7578559/0dd2ad75-44e0-40db-b09d-b1d85fcf4dd8">
+  <img width="780" alt="image" src="https://github.com/Paper-Proof/paperproof/assets/7578559/0dd2ad75-44e0-40db-b09d-b1d85fcf4dd8">
 </div>
 
 ### Expected Outcomes
@@ -49,21 +49,7 @@ We are also open to integrations with other proof assistants - feel free to sugg
 **Difficulty**: Hard
 
 
-## Project 3: Implement travel in-between theorems
-
-### Description
-
-Implement jumping between theorems like here
-https://youtu.be/DWuAGt2RDaM?si=z2xcU-I2tx8cc9V7&t=1335 
-
-### Details
-
-**Mentors**: Evgenia Karunus, Anton Kovsharov  
-**Size of project**: Medium (175 hours)  
-**Difficulty**: Medium
-
-
-## Project 4: Integration of Paperproof with Neovim and Emacs
+## Project 3: Integration of Paperproof with Neovim and Emacs
 
 ### Description
 
@@ -74,7 +60,7 @@ To implement support for Paperproof in a new text editor, you would need to rewr
 
 ### Expected Outcomes
 
-We expect fully working extensions.
+Fully working Neovim-Paperproof extension, fully working Emacs-Paperproof extension, or both - depending on the size of the project you choose.
 
 ### Skills Required
 
@@ -91,3 +77,58 @@ We expect fully working extensions.
 - Both: Medium (175 hours)  
 
 **Difficulty**: Easy
+
+
+## Project 4: Suggest theorems using Loogle
+
+### Description
+
+Loogle ([link](https://github.com/nomeata/loogle)) is a search engine for existing Lean and Mathlib theorems.  
+This project is about integrating Loogle with Papeproof. It should be possible to select multiple hypotheses and goals in Paperproof by cmd-clicking on them, and have Loogle suggest theorems that match this signature.  
+One challenging/interesting part of this project is that you will need to parse Lean's expressions and decide how to best supersede some of its subexpressions with `_` so that Loogle returns interesting/relevant results.  
+
+### Expected Outcomes
+
+We expect a PR to Paperproof that makes it possible to require Loogle suggestions.
+
+### Skills Required
+
+- experience with theorem proving in any proof assistant (required)
+- Lean (required)
+- Javascript (required)
+- React (desirable)
+- experience using Loogle (desirable)
+
+For this project we expect you not only to be familiar with Lean as a language, - we expect you to have interacted with theorem provers as a proof writer. You should be able to predict what interface proof assistant users would find most conductive to their theorem writing.
+
+### Details
+
+**Mentors**: Evgenia Karunus, Anton Kovsharov  
+**Size of project**: Large (350 hours)  
+**Difficulty**: Medium
+
+
+
+## Project 5: Implement inductives visualization
+
+### Description
+
+Lean and many other functional languages have a data structure called `inductive`. It's possible to visualise this data structure as a number of series and parallel connections. Using Javascript, we can make exploring this data structure comfortable - if we're interested in particular constructor of this inductive, we can expand it by clicking on it. To the best of our knowledge, there are no visualisations of inductives in any other systems, so this project is interesting conceptually.  
+To start with this project, we would suggest you to read "Theorem Proving in Lean 4" ([link](https://leanprover.github.io/theorem_proving_in_lean4/inductive_types.html)), in particular about the `.rec` function.  
+We would also suggest you to inspect how Papeproof renders `cases` on complex inductives (you can see that in our Readme, or [in our video tutorial](https://youtu.be/q9w1djIcCvc?si=vkdD47CojYW9aphv&t=324)).
+
+### Expected Outcomes
+
+We expect extension of Papeproof that would allow Paperproof users to hover over/click on a particular inductive, and explore it in VSCode's webview.
+
+### Skills Required
+
+- Lean (required)
+- Javscript (required)  
+- React (desirable)
+
+### Details
+
+**Mentors**: Evgenia Karunus  
+**Size of project**: Small (90 hours)  
+**Difficulty**: Medium
