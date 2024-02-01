@@ -8,7 +8,7 @@ Unlike traditional proof assistant interfaces, Paperproof shows not only the cur
 
 ### Description
 
-Lean's Paperproof is the working proof tree interface for proof assistants, and other proof assistants might benefit from a similar system.
+Lean's Paperproof is the only working proof tree interface among all proof assistants, and other proof assistants might benefit from a similar system.
 
 Like [mentioned](https://youtu.be/DWuAGt2RDaM?si=DzWxW9XVhmTtWB1v&t=533) in our Lean Together 2024 talk, Paperproof is built in such a way that integrating it with other proof assistants and other editors is straightforward. When you look at our root folder, you will see `/lean`, `/extension` and `/app` subfolders. In `/lean` folder, we keep our Lean parser; in `/extension` folder, we keep code for our VSCode extension; and in `/app`, we keep our rendering engine written in React. In order to make Paperproof work with Coq, you would need to write Coq parser (note: take a look at [Traf](https://github.com/hide-kawabata/traf), you should be able to glean some inspiration from their implementation of Coq parser), and slightly adjust Coq's VSCode extension, like shown on the following image.  
 
