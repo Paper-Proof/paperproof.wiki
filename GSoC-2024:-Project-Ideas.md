@@ -7,14 +7,11 @@
 Paperproof is built modularly, and integrating it with other proof assistants should be straightforward.  
 Like [mentioned](https://youtu.be/DWuAGt2RDaM?si=DzWxW9XVhmTtWB1v&t=533) in our Lean Together 2024 presentation, Paperproof is built in such a way that integrating it with other proof assistants and other editors is straightforward.  
 
-When you look at our root folder, you will see `/lean`, `/extension` and `/app`.  
+When you look at our root folder, you will see `/lean`, `/extension` and `/app` subfolders. In `/lean` folder, we keep our Lean parser; in `/extension` folder, we keep code for our VSCode extension; and in `/app`, we keep our rendering engine written in React. In order to make Paperproof work with Coq, you would need to write Coq parser (note: take a look at [Traf](https://github.com/hide-kawabata/traf), you should be able to glean some inspiration from their implementation of Coq parser), and slightly adjust Coq's VSCode extension, like shown on the following image.  
 
-<img width="226" alt="image" src="https://github.com/Paper-Proof/paperproof/assets/7578559/1a887807-3102-4bb9-ada2-968e81c4e7c1">
-
-In `/lean` folder, we keep our Lean parser; in `/extension` folder, we keep code for our VSCode extension; and in `/app`, we keep our rendering engine written in React. In order to make Paperproof work with Coq, you would need to write Coq parser (note: take a look at [Traf](https://github.com/hide-kawabata/traf), you should be able to glean some inspiration from their implementation of Coq parser), and slightly adjust Coq's VSCode extension, like shown on the following image.  
-
-<img width="800" alt="image" src="https://github.com/Paper-Proof/paperproof/assets/7578559/0dd2ad75-44e0-40db-b09d-b1d85fcf4dd8">
-
+<div align="center">
+  <img width="800" alt="image" src="https://github.com/Paper-Proof/paperproof/assets/7578559/0dd2ad75-44e0-40db-b09d-b1d85fcf4dd8">
+</div>
 
 ### Expected Outcomes
 
