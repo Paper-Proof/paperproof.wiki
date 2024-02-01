@@ -132,3 +132,9 @@ We expect extension of Papeproof that would allow Paperproof users to hover over
 **Mentors**: Evgenia Karunus  
 **Size of project**: Small (90 hours)  
 **Difficulty**: Medium
+
+
+
+<div align="center">
+<img width="60px" src="https://github.com/Paper-Proof/paperproof/assets/7578559/58f24cf2-4336-4376-8738-6463e3802ba0">
+</div>
