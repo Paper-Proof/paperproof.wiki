@@ -40,7 +40,7 @@ Instead of tests, we expect `Examples.v` file that shows a number of Coq theorem
 **Difficulty**: Hard
 
 
-# Project 2: Integrate Paperproof with Isabel/Metamath/any other proof assistant
+## Project 2: Integrate Paperproof with Isabel/Metamath/any other proof assistant
 
 ### Description
 
@@ -58,7 +58,7 @@ We are also open to integrations with other proof assistants - feel free to sugg
 **Difficulty**: Hard
 
 
-# Project 3: Integration of Paperproof with Neovim and Emacs
+## Project 3: Integration of Paperproof with Neovim and Emacs
 
 ### Description
 
@@ -88,7 +88,7 @@ Fully working Neovim-Paperproof extension, fully working Emacs-Paperproof extens
 **Difficulty**: Easy
 
 
-# Project 4: Suggest theorems using Loogle
+## Project 4: Suggest theorems using Loogle
 
 ### Description
 
@@ -118,7 +118,7 @@ For this project, we expect you not only to be familiar with Lean as a language,
 
 
 
-# Project 5: Implement the visualization of `inductive`s
+## Project 5: Implement the visualization of `inductive`s
 
 ### Description
 
