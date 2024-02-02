@@ -1,14 +1,14 @@
 # Projects
 
-Lean is one of the most popular proof assistants, and Paperproof is a new theorem proving interface for Lean.
+Lean is one of the leading proof assistants, and Paperproof is a new theorem proving interface for Lean.
 
-Unlike traditional proof assistant interfaces, Paperproof shows not only the current proof state (currently available hypotheses, and the goal we currently need to prove), but the full history of this proof. Paperproof notation combines the best of all worlds - it's perfectly formal like any Lean proof, it's structured like Gentzen Tree proofs, and it's readable like natural language proofs.
+Unlike traditional proof assistant interfaces, Paperproof shows not only the current proof state (currently available hypotheses, and the goal we are currently trying to close), but the full history of the proof. In this sense, Paperproof notation combines the best of all worlds - it's perfectly formal like any Lean proof, it has a rich 2D structure like Gentzen Tree proofs, and it's readable like natural language proofs.
 
 ## Project 1: Integrate Paperproof with Coq
 
 ### Description
 
-Lean's Paperproof is the only working proof tree interface among all proof assistants, and other proof assistants might benefit from a similar system.
+Are there visualisations similar to Paperproof in other proof assistants? Coq has ProofTree (2011) and Traf (2018), however both of these systems were rather experimental/proof-of-concept works, and they are not actively supported at the moment. We think other proof assistants could benefit from Paperproof, and this project is concerned with making Paperproof work for Coq.
 
 Like [mentioned](https://youtu.be/DWuAGt2RDaM?si=DzWxW9XVhmTtWB1v&t=533) in our Lean Together 2024 talk, Paperproof is built in such a way that integrating it with other proof assistants and other editors is straightforward. When you look at our root folder, you will see `/lean`, `/extension` and `/app` subfolders. In `/lean` folder, we keep our Lean parser; in `/extension` folder, we keep code for our VSCode extension; and in `/app`, we keep our rendering engine written in React. In order to make Paperproof work with Coq, you would need to write Coq parser (note: take a look at [Traf](https://github.com/hide-kawabata/traf), you should be able to glean some inspiration from their implementation of Coq parser), and slightly adjust Coq's VSCode extension, like shown on the following image.  
 
