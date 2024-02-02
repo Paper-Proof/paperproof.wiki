@@ -1,10 +1,8 @@
-# Projects
-
 Lean is one of the leading proof assistants, and Paperproof is a new theorem proving interface for Lean.
 
 Unlike traditional proof assistant interfaces, Paperproof shows not only the current proof state (currently available hypotheses, and the goal we are currently trying to close), but the full history of the proof. In this sense, Paperproof notation combines the best of all worlds - it's perfectly formal like any Lean proof, it has a rich 2D structure like Gentzen Tree proofs, and it's readable like natural language proofs.
 
-## Project 1: Integrate Paperproof with Coq
+# Project 1: Integrate Paperproof with Coq
 
 ### Description
 
@@ -42,7 +40,7 @@ Instead of tests, we expect `Examples.v` file that shows a number of Coq theorem
 **Difficulty**: Hard
 
 
-## Project 2: Integrate Paperproof with Isabel/Metamath/any other proof assistant
+# Project 2: Integrate Paperproof with Isabel/Metamath/any other proof assistant
 
 ### Description
 
@@ -60,7 +58,7 @@ We are also open to integrations with other proof assistants - feel free to sugg
 **Difficulty**: Hard
 
 
-## Project 3: Integration of Paperproof with Neovim and Emacs
+# Project 3: Integration of Paperproof with Neovim and Emacs
 
 ### Description
 
@@ -90,7 +88,7 @@ Fully working Neovim-Paperproof extension, fully working Emacs-Paperproof extens
 **Difficulty**: Easy
 
 
-## Project 4: Suggest theorems using Loogle
+# Project 4: Suggest theorems using Loogle
 
 ### Description
 
@@ -120,7 +118,7 @@ For this project, we expect you not only to be familiar with Lean as a language,
 
 
 
-## Project 5: Implement the visualization of `inductive`s
+# Project 5: Implement the visualization of `inductive`s
 
 ### Description
 
