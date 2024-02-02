@@ -2,7 +2,7 @@ Lean is one of the leading proof assistants, and Paperproof is a new theorem pro
 
 Unlike traditional proof assistant interfaces, Paperproof shows not only the current proof state (currently available hypotheses, and the goal we are currently trying to close), but the full history of the proof. In this sense, Paperproof notation combines the best of all worlds - it's perfectly formal like any Lean proof, it has a rich 2D structure like Gentzen Tree proofs, and it's readable like natural language proofs.
 
-# Project 1: Integrate Paperproof with Coq
+## Project 1: Integrate Paperproof with Coq
 
 ### Description
 
