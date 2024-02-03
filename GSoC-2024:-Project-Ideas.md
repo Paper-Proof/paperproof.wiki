@@ -96,6 +96,9 @@ Loogle ([link](https://github.com/nomeata/loogle)) is a search engine for existi
 This project is about integrating Loogle with Paperproof. It should be possible to select multiple hypotheses and goals in Paperproof by cmd-clicking on them, and have Loogle suggest theorems that match this signature.  
 One challenging/interesting part of this project is that you will need to parse Lean's expressions and decide how to best supersede some of its subexpressions with `_` in a way that makes Loogle returns interesting/relevant results.  
 
+To get started with this project, you might want to read the chapter "5.5. Interactive expressions" by Edward Ayers ([link](https://www.edayers.com/thesis/widgets#interactive-expressions)).
+Later, you might want to read selected parts from "Metaprogramming in Lean" ([link](https://leanprover-community.github.io/lean4-metaprogramming-book/)).
+
 ### Expected Outcomes
 
 We expect a PR to Paperproof that makes it possible to ask for Loogle suggestions.
@@ -122,7 +125,7 @@ For this project, we expect you not only to be familiar with Lean as a language,
 
 ### Description
 
-Lean and many other functional languages have a data structure called `inductive` (Lean is based on calculus of inductive constructions, after all!). It's possible to visualise this data structure as a number of series and parallel connections. Using Javascript, we can make exploring this data structure comfortable - if we're interested in particular constructor of this inductive, we can expand this constructor by clicking on it.
+Lean and many other functional languages have a data structure called `inductive` (Lean is based on calculus of inductive constructions, after all!). It's possible to visualise this data structure as a number of series and parallel connections. Using Javascript, we can make exploring this data structure comfortable - if we're interested in particular constructor of this inductive, we can expand this constructor by clicking on it. This should be helpful when you are writing Lean code - right now, the only way to see what can be stored inside of a particular `inductive` is to find its definition, and then to recursively find definitions for all of the arguments to its constructors - this takes a lot of clicking around.
 
 To the best of our knowledge, there are no visualisations of inductives in any other system, so this project is also interesting in a conceptual sense.  
 
