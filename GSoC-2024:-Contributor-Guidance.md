@@ -30,3 +30,6 @@ We do not require a pull request to Paperproof before you submit your applicatio
 
 The best way to contact us is to write Evgenia at lakesare@gmail.com.
 
+<div align="center">
+<img width="60px" src="https://github.com/Paper-Proof/paperproof/assets/7578559/58f24cf2-4336-4376-8738-6463e3802ba0">
+</div>
